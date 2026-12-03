@@ -1,4 +1,4 @@
-# Detection Engineernig Lab: Attack, Detect, Investigate, Document
+# SOC Investigation Lab: Attack, Detect, Investigate, Document
 
 A home lab where I run real attack techniques on a Windows 11 VM, collect the logs in Splunk, write detection rules, tune them, and document each case the way a SOC L1 analyst would. Each case follows STAR (Situation, Task, Action, Result) and maps to MITRE ATT&CK and NIST SP 800-61.
 
